@@ -1,32 +1,23 @@
-node_modules
-.env
-coverage
-coverage.json
-typechain
-typechain-types
-build/
-
-# Hardhat files
-cache
-artifacts
-
-
-# LayerZero specific files
-.layerzero
-
-# foundry test compilation files
-out
-
-# pnpm
-pnpm-error.log
-
-# Editor and OS files
-.DS_Store
-.idea
-
-.aptos
-
-shell-scripts
-
-transactions/*
-!transactions/.gitkeep
+/nbproject/
+/.idea/*
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+node_modules/
+vendor/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.egg-info/
+.tox/
+.bundle/
+Pods/
+.gradle/
+.terraform/
+bower_components/
+.cache/
+coverage/
