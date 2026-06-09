@@ -37,7 +37,8 @@
     "test:aptos": "aptos move test --dev --skip-fetch-latest-git-deps",
     "test:aptos:v6": "aptosup -s 6.0.1 && aptos move test --dev --skip-fetch-latest-git-deps",
     "test:forge": "forge test",
-    "test:hardhat": "hardhat test"
+    "test:hardhat": "hardhat test",
+    "prepare": "node scripts/setup.js"
   },
   "resolutions": {
     "ethers": "^5.7.2",
